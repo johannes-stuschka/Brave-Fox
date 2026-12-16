@@ -132,9 +132,14 @@ canvas {
   display: none;
 }
 
-.imprint-link {
+.legal-links {
   position: absolute;
   bottom: 3%;
+  display: flex;
+  gap: 20px;
+}
+
+.imprint-link {
   font-size: clamp(7px, 1.4vw, 10px);
   color: var(--cream);
   text-shadow: 2px 2px 0 var(--wood-dark);
