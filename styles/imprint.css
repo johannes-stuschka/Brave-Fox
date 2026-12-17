@@ -39,6 +39,10 @@
   padding-left: 20px;
 }
 
+.imprint-box :is(p, ul) + p {
+  margin-top: 12px;
+}
+
 .back-button {
   display: inline-block;
   margin-top: 24px;
@@ -48,6 +52,7 @@
 
 .imprint-box a {
   color: var(--cream);
+  overflow-wrap: anywhere;
 }
 
 .imprint-box a:hover {
